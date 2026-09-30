@@ -1,0 +1,20 @@
+---
+title: "A Matemática da Inteligência Artificial"
+subtitle: "Explorando a Álgebra Linear por trás dos algoritmos"
+---
+
+Bem-vindo(a). Este site reúne os notebooks produzidos na trilha de
+iniciação científica de Leandro Marcos de Deus, sob orientação da
+Profa. Maísa Kely de Melo (IFMG Campus Formiga).
+
+## Para quem é este material
+
+(preencher na ME5, seção 11.1)
+
+## Ordem sugerida de leitura
+
+(preencher na ME5 — mapa dos 4 módulos)
+
+## Como citar
+
+Ver arquivo `CITATION.cff` ou o selo de DOI no README.

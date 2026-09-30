@@ -1,0 +1,14 @@
+project:
+  type: website
+
+website:
+  title: "A Matemática da Inteligência Artificial"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Início
+
+format:
+  html:
+    theme: cosmo
+    toc: true

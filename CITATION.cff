@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Se você usar este material, por favor cite-o da seguinte forma:"
+title: "A Matemática da Inteligência Artificial: explorando a Álgebra Linear por trás dos algoritmos"
+authors:
+  - family-names: "Marcos de Deus"
+    given-names: "Leandro"
+  - family-names: "Kely de Melo"
+    given-names: "Maísa"
+date-released: 2027-08-20
+url: "https://github.com/leandromarcosdedeus/matematica-da-ia"
+license: "CC-BY-4.0"

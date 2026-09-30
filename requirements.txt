@@ -1,0 +1,6 @@
+# Gerar com: pip freeze > requirements.txt (dentro do venv ativado)
+# Placeholder inicial com o essencial da ME0:
+numpy
+matplotlib
+plotly
+jupyter
